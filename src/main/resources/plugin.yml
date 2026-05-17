@@ -1,0 +1,33 @@
+name: Virtude
+version: '${project.version}'
+main: com.virtude.VirtudePlugin
+api-version: '1.21'
+author: chamorot
+description: A unique legendary sword — only one may exist in the world at a time.
+
+commands:
+  virtude:
+    description: Check whether Virtude exists in the world.
+    usage: /virtude
+    permission: virtude.info
+
+  give_virtude:
+    description: Forge and give the Virtude sword to a player.
+    usage: /give_virtude [player]
+    permission: virtude.give
+
+  del_virtude:
+    description: Permanently remove Virtude from the world.
+    usage: /del_virtude
+    permission: virtude.delete
+
+permissions:
+  virtude.info:
+    description: Check Virtude's existence status.
+    default: true
+  virtude.give:
+    description: Give the Virtude sword.
+    default: op
+  virtude.delete:
+    description: Delete the Virtude sword.
+    default: op

@@ -1,0 +1,10 @@
+virtude-exists: false
+
+virtude:
+  passive-chance: 10.0   # % chance on hit to trigger Haste III
+  cooldown: 60           # seconds for Resolute Stance cooldown
+
+messages:
+  no-permission: "&cYou do not have permission to do that."
+  already-exists: "&6[Virtude] &cThe sword already exists in the world. It cannot be forged twice."
+  given: "&6[Virtude] &aVirtude has been given to &e%player%&a."
